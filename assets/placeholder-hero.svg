@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Wellness banner placeholder">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf7f6" />
+      <stop offset="100%" stop-color="#dcefed" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="20" fill="url(#heroBg)" />
+  <circle cx="480" cy="95" r="70" fill="#63b3ad" opacity="0.14" />
+  <circle cx="120" cy="310" r="95" fill="#66509a" opacity="0.1" />
+  <path d="M265 215c0-32 26-58 58-58 10 0 19 2 27 7-3 30-28 54-59 54-9 0-18-1-26-3z" fill="#58adad" opacity="0.75" />
+  <text x="300" y="260" text-anchor="middle" fill="#2c4a4a" font-family="'Poppins', Arial, sans-serif" font-size="20" font-weight="600">BeBodywise Wellness</text>
+</svg>

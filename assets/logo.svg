@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="BeBodywise">
+  <circle cx="14" cy="20" r="8" fill="#63b3ad" />
+  <circle cx="14" cy="20" r="3.5" fill="#ffffff" />
+  <text x="30" y="26" fill="#ffffff" font-family="'Poppins', 'Avenir Medium', Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.4">BeBodywise</text>
+</svg>
