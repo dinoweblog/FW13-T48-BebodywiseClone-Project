@@ -1,3 +1,39 @@
+// Global fallback for broken/expired Cloudinary images
+function applyImageFallback(img) {
+  if (!img || img.tagName !== "IMG" || img.dataset.fallbackApplied) return;
+  if (!img.src || !img.src.includes("res.cloudinary.com")) return;
+  img.dataset.fallbackApplied = "true";
+
+  if (img.closest("#logo, .top-footer")) {
+    img.src = "assets/logo.svg";
+  } else if (img.closest("#womanShow")) {
+    img.style.display = "none";
+  } else if (img.closest("#navbar, .social-media-footer")) {
+    img.src = "assets/placeholder-icon.svg";
+    img.style.width = "24px";
+    img.style.height = "24px";
+    img.style.objectFit = "contain";
+  } else if (img.closest("#bodyPart, #topCard, #feeling, #meet, .refers-earn")) {
+    img.src = "assets/placeholder-hero.svg";
+  } else {
+    img.src = "assets/placeholder-product.svg";
+  }
+}
+
+document.addEventListener(
+  "error",
+  (event) => {
+    applyImageFallback(event.target);
+  },
+  true
+);
+
+document.querySelectorAll("img").forEach((img) => {
+  if (img.complete && img.naturalWidth === 0) {
+    applyImageFallback(img);
+  }
+});
+
 // Account section js
 
 

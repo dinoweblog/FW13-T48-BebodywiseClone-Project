@@ -3,7 +3,7 @@ function navbar(){
     <ul>
       <li id="logo">
         <img
-          src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_800,c_limit/v1606295435/staging/Home/Images/bodywise-logo.png"
+          src="assets/logo.svg"
           alt=""
         />
       </li>
@@ -29,20 +29,29 @@ function navbar(){
         <ul>
           <li id="sortVideo">
             <img
-              src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_48/v1625218424/staging/Home/Images/BW_Explore_W_3x.png"
-              alt=""
+              src="assets/icon-wallet.svg"
+              alt="Wallet"
+              width="36"
+              height="24"
+              style="width: 36px; height: 24px; object-fit: contain;"
             />
           </li>
           <li id="searchFun" id="searchBtn">
             <img
-              src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_48/v1603950724/staging/Home/Images/u_search.svg"
-              alt=""
+              src="assets/icon-search.svg"
+              alt="Search"
+              width="36"
+              height="24"
+              style="width: 36px; height: 24px; object-fit: contain;"
             />
           </li>
           <li id="accountBtn">
             <img
-              src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_48/v1603950724/staging/Home/Images/u_user.svg"
-              alt=""
+              src="assets/icon-user.svg"
+              alt="Account"
+              width="36"
+              height="24"
+              style="width: 36px; height: 24px; object-fit: contain;"
             />
 
             <ul id="profile" class="profileDetails">
@@ -57,8 +66,11 @@ function navbar(){
           </li>
           <li id="whatsappBtn">
             <img
-              src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_48/v1603950724/staging/Home/Images/WhastApp.svg"
-              alt=""
+              src="assets/icon-whatsapp.svg"
+              alt="WhatsApp"
+              width="36"
+              height="24"
+              style="width: 36px; height: 24px; object-fit: contain;"
             />
           </li>
           <li id="cartBtn">

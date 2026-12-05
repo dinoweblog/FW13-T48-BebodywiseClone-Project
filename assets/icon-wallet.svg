@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 36 24" width="36" height="24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Wallet">
+  <rect x="2.5" y="5.5" width="19" height="14" rx="2.5" />
+  <path d="M16 11h5.5v4H16a2 2 0 0 1 0-4z" />
+  <circle cx="16.5" cy="13" r="0.8" fill="#ffffff" stroke="none" />
+  <path d="M5.5 5.5l10-2.5a1 1 0 0 1 1.2.7l.4 1.8" />
+</svg>

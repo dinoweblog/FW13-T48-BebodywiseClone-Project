@@ -5,7 +5,7 @@ function footer() {
                 <div class="footer-content">
                     <div class="top-footer">
                         <div>
-                            <img src="https://res.cloudinary.com/mosaic-wellness/image/upload/f_auto,w_800,c_limit/v1606295435/staging/Home/Images/bodywise-logo.png" alt="BeBodyWise" width="141px">
+                            <img src="assets/logo.svg" alt="BeBodyWise" width="141px">
                         </div>
                         <ul>
                             <li>
