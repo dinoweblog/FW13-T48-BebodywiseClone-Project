@@ -55,7 +55,8 @@ li {
   font-size: 15px;
   font-weight: bold;
   cursor: pointer;
-  padding: 16px 0;
+  padding: 10px 0;
+  white-space: nowrap;
 }
 
 #logo {
@@ -64,7 +65,11 @@ li {
   align-items: center;
 }
 #logo img {
-  width: 100%;
+  height: 40px;
+  max-height: 40px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
 #dropDownBtn > span {
@@ -352,7 +357,7 @@ input:focus {
   display: grid;
   grid-template-columns: 50% 40%;
   margin: auto;
-  margin-top: 100px;
+  margin-top: 120px;
   justify-content: space-between;
   color: white;
 }
@@ -1109,18 +1114,22 @@ input:focus {
   background-color: rgb(241, 241, 241);
 }
 
+#cartBtn {
+  position: relative;
+}
+
 #cartCount {
-  width: 6px;
-  height: 6px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
   font-size: 11px;
   text-align: center;
   position: absolute;
-  right: 30px;
-  top: 6px;
+  right: -8px;
+  top: -8px;
   background-color: rgb(255, 192, 67);
   color: rgb(0, 0, 0);
-  padding: 5px;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
